@@ -130,39 +130,126 @@ Posteriormente o transformador foi fabricado e soldado na placa, como mostrado n
 
 #### 1.4.1 Especificações de Projeto 
 
-As especificações de projeto são mostradas na tabela abaixo: 
+**Potência de trabalho:**
+
+A razão potência-tanque usual é de $8$ a $15W/L$, sendo a potência do piezo $35W$ e o volume do recipiente $1,3L$. Assim, a **faixa de potência de trabalho** é de $10,4$ a $19,5W$.  
+
+Com o intuito de trabalharmos com folga e ter a oportunidade de testar os limites da limpadora, optou-se por superdimensionar a especificaçãp de potência($30W$), deixando para controlar o limite desejado via software. 
+
+O cálculo da relação de espiras é dado na **Figura 12**.
+> Obs: A resistência de ressônancia do pizoelétrico mudou para $324 \Omega$ com a bacia acoplada. 
+
+<div align=center>
+<h5>Figura 12: Cálculo da relação de espiras</h5>
+<img src="img/relacao_espiras.png" width="600">
+</div> <br>
+ 
+
+**Parâmetros de segurança:**
+
+A profundidade pelicular $\delta$ é dada por
+
+$$
+\delta = \sqrt{\frac{\rho}{\pi f \mu}}
+$$
+
+Onde:
+- $\delta$ = Profundidade pelicular ($m$)
+- $\rho$ = Resistividade do material ($\Omega \cdot m$)
+- $f$ = Frequência ($Hz$)
+- $\mu = \mu_0 \mu_r =$ Permeabilidade magnética absoluta ($H/m$)
+
+A aproximação prática é:
+
+$$
+\delta_{Cu} \approx \frac{75}{\sqrt{f}} \quad [\text{mm}]
+$$ 
 
 <br>
 
-| Categoria | Parâmetro | Símbolo | Valor | Unidade | Observação |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Potência** | Potência do Piezo (Carga) | $P_{piezo}$ | 35 | W | |
-| | Potência de Trabalho (Projeto) | $P$ | 30 | W | Superdimensionado para folga |
-| **Primário** | Tensão do Primário | $V_{PKpri}$ | 24 | V | |
-| | Corrente do Primário | $I_{PKpri}$ | 1,25 | A | |
-| **Secundário** | Tensão do Secundário (RMS) | $V_{sec}$ | 98,5901 | V | |
-| | Corrente do Secundário (RMS) | $I_{sec}$ | 0,3043 | A | |
-| **Relação de espiras** | a | $a$ | 4.1079 |  | Considerando valores RMS|
-| **Segurança** | Densidade de Corrente Segura | $J$ | 3 | A/mm² | |
-| | Profundidade Pelicular | $\delta$ | 0,2372 | mm |
-| **Núcleo** | Tipo de Núcleo | - | ETD | - | Formato E duplo, cilindro central |
-| | Fator de Indutância | $A_L$ | 1,8296 | $\mu H/espiras^2$ | Obrtido pela ponte LCR |
-| | Área da Seção Transversal Efetiva | $A_e$ | 107 | mm² | Datasheet |
-| | Área da Janela do Carretel | $A_w$ | 154,768 | mm² | Datasheet |
+Assim, os **parâmetros de segurança** são:
 
-> Obs.: Para mais detalhes sobre como as especificações foram obtidas, clique [aqui](/etapa_3/especificacao_fundamentacao.md). As especificações do núcleo foram obtidas empíricamente, conforme descrito no arquivo.
- 
+- Profundidade pelicular para o pior caso($100kHz$): $\delta \approx 0,2372mm$;
+- Densidade de corrente segura: $J \geq 3 \, \text{A/mm}^2$ 
+
+<br>
+
+**Parâmetros e caracterização do núcleo:**
+
+O núcleo ETD (formato "E" duplo, com cilindro central) foi obtido de um transformador da série ERL35, com as seguintes características disponíveis via datasheet.  
+
+Área da Seção Transversal Efetiva ($A_e$) e Área da Janela do Carretel ($A_w$), conforme a **Figura 13**:  
+
+<div align=center>
+<h5>Figura 13 - Diâmetro do núcleo</h5>
+<img src="img/nucleo_dim.png" width="600">
+</div> 
+
+$$A_e = 107mm^2 $$
+$$
+A_w = l \cdot h = 27,2 \cdot 5,69 = 154,8 mm^2
+$$
+
+Onde $A_e$ define o fluxo magnético máximo antes da saturação, enquanto que $A_w$, a área útil para o enrolamento do cobre.
+
+Algumas especificações referentes ao núcleo são obtidas de forma empírica: 
+
+Fator de indutância $A_L$:
+
+<br>
+
+Através da equação genérica da indutância:
+
+$$
+L = \frac{\mu_0 \mu_r N^2 A_e}{l_e} = \left(\frac{\mu_0 \mu_r A_e}{l_e}\right)N^2
+$$
+
+$$
+A_L = \frac{L}{N^2} = \frac{\mu_0 \mu_r A_e}{l_e}
+$$
+
+Onde:
+- $A_L$ = fator de indutância $[\mu H/espiras^2]$(*dependente apenas das características do núcleo*);
+- $\mu_0$ = permeabilidade do vácuo;
+- $\mu_r$ = permeabilidade relativa;
+- $N$ = espiras;
+- $A_e$ = área efetiva da seção transversal;
+- $l_e$ = comprimento efetivo do caminho magnético;
+- $L$ = indutância característica da bobina.
+
+$A_L$ pode ser inferida empíricamente através de uma ponte LCR. A equação obtida anteriormente ainda é importante para cálculos futuros.
+
+<br>
+
+Conhecendo o número de espiras é possível encontrar $A_L$ medindo o valor da indutância pela ponte LCR, conforme figura abaixo:
+
+<div align=center>
+<h5>Figura 14 - Medição de L através da ponte LCR</h5>
+<img src="img/ponte_lcr.jpeg" width="300">
+</div> <br><br>
+
+Portanto:
+$$
+A_L = \frac{2,115m \,H}{34^2} = 0,46\mu \,H/espiras^2
+$$
+
+> Obs: Todos os parâmetros obtidos são especificações de projeto necessárias para o dimensionamento do trafo.
 
 #### 1.4.2 Dimensionamento da Bitola dos Cabos
 
-Levando em consideração as especificações da tabela anterior, obteve-se os parâmetros de bitola para o primário e secundário, conforme a **Figura 12** abaixo.
+Levando em consideração as especificações anteriores, obteve-se os parâmetros de bitola para o primário e secundário, conforme a **Figura 15** abaixo.
 
 <div align=center>
-<h5>Figura 12: Dimensionamento de bitola e número de cabos</h5>
+<h5>Figura 15: Dimensionamento de bitola e número de cabos</h5>
 <img src="img/trafo_dim_bitola.png" width="500">
 </div> <br>
 
-> Obs.: Para mais detalhes sobre como os parâmetros foram obtidos, clique [aqui](/etapa_3/especificacao_fundamentacao.md).
+Onde:
+- $D_{máx}$: regra prática de dimensionamento para o diâmetro de bitola;
+- AWG: pdrão de medida da indústria;
+- $fios$: número de fios bifilares, obtidos através da relação entre a área do condutor que respeita o parâmetro de segurança $J$ e a área do condutor que respeita o parâmetro de segurança $D_{máx}$; 
+
+Por margem de segurança, escolheu-se usar $fios_{pri}=4$ e $fios_{sec}=1$.
 
 #### 1.4.4 Dimensionamento do número de Espiras
 
@@ -170,73 +257,67 @@ Levando em consideração as especificações da tabela anterior, obteve-se os p
 O número de espiras do primário é obtido pela lei de Faraday para uma onda quadrada:
 
 $$
-N_P = \frac{V_Pt_{on}}{4B_{max}A_e}
+N_{pri} = \frac{V_{pri}t_{on}}{4B_{max}A_e}
 $$
 
+Onde:
+- $V_{pri}$: Tensão RMS de um dos enrolamentos do primário;
+- $t_{on}$: tempo de conduçãodo enrolamento;
+- $B_{máx}$: Fluxo magnético máximo no núcleo.
 
 **Secundário:**  
 Pela relação de transformação do conversor push-pull:
 
 $$
-\frac{V_S}{V_P} = 2 \, \frac{N_S}{N_P}D
+\frac{V_{sec}}{V_{pri}} = 2 \, \frac{N_{sec}}{N_{pri}}D
 $$
 
 $$
-N_S = \frac{1}{2} \left( \frac{V_S}{V_P} \right) \left( \frac{N_P}{D} \right)
+N_{sec} = \frac{1}{2} \left( \frac{V_{sec}}{V_{pri}} \right) \left( \frac{N_{pri}}{D} \right)
 $$
 
-Constrói-se uma tabela, analisa-se os valores e se escolhe um número de espiras para o primário e secundário. Observando a tabela da **Figura 13**, optou-se por fabricar o trafo para $N_{pri}=7$ e $N_{sec}=29$.
+Onde:
+- $D$: Duty cycle do PWM.
+
+A partir das equações acima, chuta-se um vetor de números de espiras do primário, calcula-se os outros valores a partir deste e constrói-se uma tabela, conforme a **Figura 16** e **Figura 17** abaixo. Observe que $D=0,5$ é escohido por se tratar do pior caso. 
 
 <div align=center>
-<h5>Figura 13: Dimensionamento de espiras no primário e secundário</h5>
+<h5>Figura 16: Dimensionamento de espiras no primário e secundário</h5>
+<img src="img/trafo_dim_laco.png" width="500">
+</div> <br>
+
+<div align=center>
+<h5>Figura 17: Dimensionamento de espiras no primário e secundário - tabela</h5>
 <img src="img/trafo_dim_tabela.png" width="700">
 </div> <br>
+
+Analisa-se os valores e se escolhe um número de espiras para o primário e secundário. Observando a tabela da **Figura 17**, optou-se por fabricar o trafo para $N_{pri}=7$ e $N_{sec}=29$.
+
+> Obs: Os cálculos foram feitos através do software Smath, e o arquivo de cálculo pode ser acessado na pasta [etapa_3/hardware/trafo](/etapa_3/hardware/trafo/simulacao/).
 
 
 #### 1.4.5 Verificação da Área de Cobre
 
-Antes de enrolar, é necessário confirmar que todo o cobre cabe fisicamente na janela do carretel. Calcula-se a **Área de Cobre Nua (BCA)** de cada enrolamento:
-
-$$
-BCA = \sum_{i} \left( N_i \cdot m_i \cdot \pi \, r_i^2 \right)
-$$
-
-Onde, para cada enrolamento $i$:
-- $N_i$: número de espiras (considerando as duas metades quando houver tomada central)
-- $m_i$: número de fios em paralelo por espira
-- $r_i$: raio do fio elementar
-
-Compara-se então com a área da janela do carretel ($A_w$):
-
-$$
-\text{Área Utilizada} = \frac{BCA}{A_w} \times 100
-$$
-
-**Critério de aprovação:** $BCA$ deve ficar entre $35\%$ e $40\%$ de $A_w$.
-
-- $> 40\%$: o cobre não cabe $\rightarrow$ escolher núcleo/carretel maior
-- $\ll 40\%$: núcleo superdimensionado $\rightarrow$ escolher núcleo menor
-
-Os $60$–$65\%$ restantes são destinados a isolamento do esmalte, fator de empacotamento, fita isolante, tubos termorretráteis e espaços vazios.
+Como o núcleo é muito grande(superdimensionado), não teve necessidade da verificação da área ocupada pelo cobre
 
 #### 1.4.6 Simulação
 
-Para verificação dos cálculos, simula-se um trafo em uma configuração parecida com a de aplicação. Utilizando o LTspice, obteve-se a simulação descrita na **Figura 14** e **Figura 15**.
+Para verificação dos cálculos, simulou-se um trafo em uma configuração parecida com a de aplicação, levando em conta o modelo spice dos MOSFETS e do driver de corrente. Os arquivos de simulação podem ser acessados na pasta [etapa_3/hardware/trafo](/etapa_3/hardware/trafo/simulacao/). 
+> Obs: O único modelo spice encontrado para o driver, na verdade, é um modelo Pspice, sendo incompatível com o LTspice. Assim sendo, o arquivo foi convertido de Pspice para LTspice, utilizando-se de IA.
 
-<table align="center">
-  <tr>
-    <td align="center">
-    <h5>Figura 14: Esquema elétrico</h5>
-      <img width="800" src="img/trafo_sim_sch.png" />
-    </td>
-    <td align="center">
-    <h5>Figura 15: Simulação no tempo</h5>
-      <img width="800" src="img/trafo_sim_grafico.png" />
-    </td>
-  </tr>
-</table>
+A simulação é descrita na **Figura 17** e **Figura 18**.
 
-A simulação levou em conta o modelo spice dos MOSFETS e do driver de corrente. Os arquivos de simulação podem ser acessados na pasta [etapa_3/hardware/trafo](/etapa_3/hardware/trafo/simulacao/). Além disso, a ferramenta de cálculo usada foi o Smath, e o arquivo de projeto pode ser encontrado na mesma pasta.
+<div align=center>
+<h5>Figura 18: Esquema elétrico</h5>
+<img src="img/trafo_sim_sch.png" width="700">
+</div> <br>
+
+<div align=center>
+<h5>Figura 19: Simulação no tempo</h5>
+<img src="img/trafo_sim_grafico.png" width="700">
+</div> <br>
+
+Os gráficos mostram o que se esperava: $V(o)_{RMS}/V(a,b) \approx 3,67$ é apróximo da relação de espiras(4,1) calculada, desconsidarando-se os surtos em $V(a,b)$. Além disso, os surtos em $V(a,b)$ surgem devido ao corte de $V(ga)$, o PWM no gate do MOSFET A. Como o MOSFET deixa de conduzir e o indutor tende a manter a corrente, surge as tensões de pico vistas.
 
 #### 1.4.7 Construção
 
@@ -248,29 +329,29 @@ A construção se deu, basicamente, com 4 fios trançados para o primário, e 1 
 
 ### Bucks e LDO
 
-Primeiro verificamos se a conversão de energia estava estável. Podemos ver que as tensões estão corretas e estáveis o suficiente pela medida "Avg" na parte inferior das Figuras 12, 13, e 14.
+Primeiro verificamos se a conversão de energia estava estável. Podemos ver que as tensões estão corretas e estáveis o suficiente pela medida "Avg" na parte inferior das Figuras 20, 21, e 22.
 
-A Figura 15 mostra o setup de teste com uma fonte de bancada gerando a tensão de entrada de 24V.
+A Figura 23 mostra o setup de teste com uma fonte de bancada gerando a tensão de entrada de 24V.
 
 <table align="center">
   <tr>
     <td align="center">
-    <h5>Figura 12: Buck 12V</h5>
+    <h5>Figura 20: Buck 12V</h5>
       <img width="400" src="img/buck5v.png" />
     </td>
     <td align="center">
-    <h5>Figura 13: Buck 5V</h5>
+    <h5>Figura 21: Buck 5V</h5>
       <img width="400" src="img/buck12v.png" />
     </td>
     <td align="center">
-    <h5>Figura 14: LDO</h5>
+    <h5>Figura 22: LDO</h5>
       <img width="400" src="img/ldo.png" />
     </td>
   </tr>
 </table>
 
 <div align=center>
-<h5>Figura 15: Tensão de entrada</h5>
+<h5>Figura 23: Tensão de entrada</h5>
 <img src="img/test_setup.jpeg" width="600">
 </div> <br>
 
@@ -282,16 +363,16 @@ O PWM foi configurado conforme na CubeMX da seguinte forma:
 - CH1 polarity: HIGH
 - CH2 polarity: LOW
 
-A representação gráfica da configuração e o resultado estão apresentados respectivamente nas Figuras 16 e 17.
+A representação gráfica da configuração e o resultado estão apresentados respectivamente nas Figuras 24 e 25.
 
 <table align="center">
   <tr>
     <td align="center">
-    <h5>Figura 16: PWM</h5>
+    <h5>Figura 24: PWM</h5>
       <img width="500" src="img/pwm.png" />
     </td>
     <td align="center">
-    <h5>Figura 17: Entrada do driver</h5>
+    <h5>Figura 25: Entrada do driver</h5>
       <img width="600" src="img/driver_in.png" />
     </td>
   </tr>
@@ -301,10 +382,10 @@ A representação gráfica da configuração e o resultado estão apresentados r
 
 Uma tensão de 12V foi colocada no primário para verificar a tensão de saída. Com 24V, o esperado é que a saída estivesse em torno de 316V pico-a-pico.
 
-Este valor estava sendo alcançado já com 12V conforme mostra a Figura 18, indicando uma amplificação maior do que a esperada, portanto será necessário reduzir o número de voltas no secundário.
+Este valor estava sendo alcançado já com 12V conforme mostra a Figura 26, indicando uma amplificação maior do que a esperada, portanto será necessário reduzir o número de voltas no secundário.
 
 <div align=center>
-<h5>Figura 18: Tensão de saida</h5>
+<h5>Figura 26: Tensão de saida</h5>
 <img src="img/tensao_saida.gif" width="300">
 </div> <br>
 
@@ -313,10 +394,10 @@ Este valor estava sendo alcançado já com 12V conforme mostra a Figura 18, indi
 O primeiro teste foi feito com uma média de 16W (16V/1A). O duty cycle estava configurado em 45%, mas os mosfets ultrapassaram 50ºC em aproximadamente 2 minutos, indicando que havia mais corrente reativa do que o esperado no primário.
 
 
-Um mosfet apresenta um aumento de temperatura maior e mais rápido que outro, o que indica um possível desbalanço no núcleo do transformador. A Figura 19 mostra a tensão em ambas as bobinas do primário sobrepostas para verificar a simetria.
+Um mosfet apresenta um aumento de temperatura maior e mais rápido que outro, o que indica um possível desbalanço no núcleo do transformador. A Figura 27 mostra a tensão em ambas as bobinas do primário sobrepostas para verificar a simetria.
 
 <div align=center>
-<h5>Figura 19: Simetria do núcleo</h5>
+<h5>Figura 27: Simetria do núcleo</h5>
 <img src="img/simetria.png" width="600">
 </div> <br>
 
@@ -329,34 +410,38 @@ Alguns testes foram conduzidos com o papel alumínio para verificar a homogeneid
 
 ### Teste de Limpeza
 
+<<<<<<< Updated upstream
 Definição de material para teste de limpeza
 Usamos alguns itens simples para testes: Papel alumínio, caneta em plástico e um brinco sujo. Para a eficiência total do projeto precisamos usar produtos de limpeza adequados. Existem linhas de produtos de limpeza especificamente para limpadores ultrassônicos. Pesquisamos alguns produtos e concluímos que os produtos de limpeza são fundamentais para o melhor aproveitamento do limpador ultrassônico, pois só com água não é possível ter muitos resultados.
 
 Os testes preliminares foram realizados com uma frequência fixa. Neste modo, era perceptível que ondas estacionárias estavam se formando pelo padrão no fundo da bacia e pela presença de minibolhas que permaneciam presas na mesma área, como mostrado respectivamente nas Figuras 20 e 21 (centro da imagem).
+=======
+Os testes preliminares foram realizados com uma frequência fixa. Neste modo, era perceptível que ondas estacionárias estavam se formando pelo padrão no fundo da bacia e pela presença de minibolhas que permaneciam presas na mesma área, como mostrado respectivamente nas Figuras 28 e 29 (centro da imagem).
+>>>>>>> Stashed changes
 
 <div align=center>
-<h5>Figura 20: Ondas estacionárias</h5>
+<h5>Figura 28: Ondas estacionárias</h5>
 <img src="img/onda_estacionaria.png" width="500">
 </div> <br>
 
 <div align=center>
-<h5>Figura 21: Minibolha presa</h5>
+<h5>Figura 29: Minibolha presa</h5>
 <img src="img/bolha_parada.gif" width="300">
 </div> <br>
 
-Para dispersar essas bolhas estacionárias, foi realizado um sweep de frequência, o que se mostrou eficaz conforme mostrado na Figura 22, onde há uma bolha no centro da imagem que se junta com outra e segue para a superfície.
+Para dispersar essas bolhas estacionárias, foi realizado um sweep de frequência, o que se mostrou eficaz conforme mostrado na Figura 30, onde há uma bolha no centro da imagem que se junta com outra e segue para a superfície.
 
 O código para o teste pode ser acessado em [software](./software/main.c)
 
 <div align=center>
-<h5>Figura 22: Minibolha sendo dispersada</h5>
+<h5>Figura 30: Minibolha sendo dispersada</h5>
 <img src="img/bolha_indo_embora.gif" width="300">
 </div> <br>
 
-A Figura 23 mostra bolhas se formando ao redor do objeto solto no recipiente.
+A Figura 31 mostra bolhas se formando ao redor do objeto solto no recipiente.
 
 <div align=center>
-<h5>Figura 23: Bolhas na superfície do objeto</h5>
+<h5>Figura 31: Bolhas na superfície do objeto</h5>
 <img src="img/bolhas.gif" width="300">
 </div> <br>
 
