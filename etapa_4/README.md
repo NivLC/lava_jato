@@ -8,6 +8,21 @@ Na etapa 4, objetiva-se:
 
 ## 1. Modelo 3D
 
+Como decidido na [etapa 2](../etapa_2/README.md), o case da limpadora foi projetado para impressão 3D. Objetivou-se modelar um case que fosse, ao mesmo tempo, seguro, bonito e prático. O primeiro rascunho conceitual pode ser visto na Figura [].
+
+<div align=center>
+<h5>Figura : Rascunho conceitual</h5>
+<img src="img/case_conceito.jpeg" width="500">
+</div> <br>
+
+**Segurança:** A disposição mostrada no rascunho possibilitou uma modelagem 3D compartimentada, separando majoritariamente as partes críticas de alimentação e controle, da parte que comporta líquidos e da parte de interface humano/máquina.
+
+**Ergonomia e Usabilidade:** Pensando-se na ergonomia e usabilidade, optou-se por empilhar as partes, mantendo a interface a frente, levemente inclinada, possibilitando, assim, que o usuário possa manusear o equipamento ao mesmo tempo que tenha uma vista superior do que está no recipiente.
+
+**Materiais e Acabamentos:** O material x foi usado por fácil acesso através do laboratório LPAE e por simplicidade na prototipagem, podendo ser substituido futuramente por ABS, que é um material resistente ao calor e a água.
+
+**Ferramenta de modelagem 3D:** O [Onshape](https://www.onshape.com/en/) foi escolhido como ferramenta de modelagem devido à sua facilidade de aprendizado, com cursos na própria plataforma, e facilidade de uso por ser uma ferramenta que roda na nuvem, sem necessidade de instalação e processamento local.
+
 ## 2. Testes e Ajustes
 
 Na etapa anterior a transferência de potência do cristal para o recipiente de limpeza não se mostrou muito eficiente, além de indicar a formação de ondas estacionárias. Para contornar esses problemas, foram feitos ajustes em firmware e hardware.
