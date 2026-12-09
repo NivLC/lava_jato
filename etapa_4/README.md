@@ -8,24 +8,14 @@ Na etapa 4, objetiva-se:
 
 ## 1. Protótipo final: Refinamento, consolidação do design e interface humano máquina
 
-## 1.2 Modelo 3D
-
-Como decidido na [etapa 2](../etapa_2/README.md), o case da limpadora foi projetado para impressão 3D. Objetivou-se modelar um case que fosse, ao mesmo tempo, seguro, bonito e prático. O primeiro rascunho conceitual pode ser visto na Figura [].
+Como decidido na [etapa 2](../etapa_2/README.md), o case da limpadora foi projetado para impressão 3D. Objetivou-se, em conjunto com os ajustes necessários em hardware e software, modelar um case que fosse, ao mesmo tempo, seguro, bonito e prático. O primeiro rascunho conceitual pode ser visto na Figura 1.
 
 <div align=center>
-<h5>Figura : Rascunho conceitual</h5>
+<h5>Figura 1: Rascunho conceitual</h5>
 <img src="img/case_conceito.jpeg" width="500">
 </div> <br>
 
-**Segurança:** A disposição mostrada no rascunho possibilitou uma modelagem 3D compartimentada, separando majoritariamente as partes críticas de alimentação e controle, da parte que comporta líquidos e da parte de interface humano/máquina.
-
-**Ergonomia e Usabilidade:** Pensando-se na ergonomia e usabilidade, optou-se por empilhar as partes, mantendo a interface a frente, levemente inclinada, possibilitando, assim, que o usuário possa manusear o equipamento ao mesmo tempo que tenha uma vista superior do que está no recipiente.
-
-**Materiais e Acabamentos:** O material x foi usado por fácil acesso através do laboratório LPAE e por simplicidade na prototipagem, podendo ser substituido futuramente por ABS, que é um material resistente ao calor e a água.
-
-**Ferramenta de modelagem 3D:** O [Onshape](https://www.onshape.com/en/) foi escolhido como ferramenta de modelagem devido à sua facilidade de aprendizado, com cursos na própria plataforma, e facilidade de uso por ser uma ferramenta que roda na nuvem, sem necessidade de instalação e processamento local.
-
-## 1.3 Ajustes
+## 1.1 Ajustes
 
 Na etapa anterior a transferência de potência do cristal para o recipiente de limpeza não se mostrou muito eficiente, além de indicar a formação de ondas estacionárias. Para contornar esses problemas, foram feitos ajustes em firmware e hardware.
 
@@ -43,6 +33,85 @@ A mudança mais impactante do projeto foi a troca do recipiente de limpeza para 
 ### Firmware
 
 
+
+
+## 1.2 Modelo 3D
+
+**Segurança:** A disposição mostrada no rascunho da Figura 1 possibilitou uma modelagem 3D compartimentada, separando majoritariamente as partes críticas de alimentação e controle, da parte que comporta líquidos e da parte de interface humano/máquina.
+
+**Ergonomia e Usabilidade:** Pensando-se na ergonomia e usabilidade, optou-se por empilhar as partes, mantendo a interface a frente, levemente inclinada, possibilitando, assim, que o usuário possa manusear o equipamento ao mesmo tempo que tenha uma vista superior do que está no recipiente.
+
+**Materiais e Acabamentos:** O material PLA foi usado por fácil acesso através do laboratório LPAE e por simplicidade na prototipagem, podendo ser substituido futuramente por ABS, que é um material mais resistente ao calor e a água.
+
+**Ferramenta de modelagem 3D:** O [Onshape](https://www.onshape.com/en/) foi escolhido como ferramenta de modelagem devido à sua facilidade de aprendizado, com cursos na própria plataforma, e facilidade de uso por ser uma ferramenta que roda na nuvem, sem necessidade de instalação e processamento local. O modelo 3D poder ser aberto em modo de visualização interativa clicando [aqui](https://cad.onshape.com/documents/ac79d6f3873018d1fca5b8f2/w/4d895a6011140ff1b14e94cd/e/c3d47eaa963475994c432ad5?renderMode=0&uiState=6b197fd0acb8cc518678c913). 
+
+Veja, nas Figuras [] a [], as vistas de cada parte do modelo.
+
+<table align="center">
+  <tr>
+    <td align="center">
+    <h5>Figura : Vistas - Base da bacia</h5>
+      <img width="500" src="img/case_vistas_base_bacia.png" />
+    </td>
+    <td align="center">
+    <h5>Figura : Vistas - Base da fonte/controle</h5>
+      <img width="500" src="img/case_vistas_base_fonte.png" />
+    </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td align="center">
+    <h5>Figura : Vistas - Base do display</h5>
+      <img width="500" src="img/case_vistas_base_display.png" />
+    </td>
+    <td align="center">
+    <h5>Figura : Vistas - Tampa do display</h5>
+      <img width="500" src="img/case_vistas_tampa_display.png" />
+    </td>
+  </tr>
+</table>
+
+Na base da bacia, foi previsto um futo para passar a fiação necessária do piezoelétrico para a placa de controle; Na base da fonte e da placa de controle, foi previsto encaixes para a fonte, com plataformas elevadas para parafusar a placa de controle acima da fonte. Além disso, foi previsto um encaixe em T entre a base da fonte com a base do display, e um furo retangular para passar a fiação necessária entre a fonte, placa de controle e o display. Já na tampa do display, foi previsto, também, um encaixe em T com a base do display, além de espaçadores para parafusar o display e o knob.  A seguir, na Figura [],  uma prévia do modelo completo.
+
+<div align=center>
+<h5>Figura []: Prévia do modelo 3D</h5>
+<img src="img/case_modelo3D.png" width="500">
+</div> <br>
+
+**Impressão do case completa**: Veja, da Figura[] a Figura[], imagens da impressão do case e o case completo.
+
+<table align="center">
+  <tr>
+    <td align="center">
+    <h5>Figura : Base da bacia</h5>
+      <img width="500" src="img/case_base_bacia" />
+    </td>
+    <td align="center">
+    <h5>Figura : Base da fonte/controle</h5>
+      <img width="500" src="img/case_base_fonte" />
+    </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td align="center">
+    <h5>Figura : Base do display</h5>
+      <img width="500" src="img/case_base_display" />
+    </td>
+    <td align="center">
+    <h5>Figura : Tampa do display</h5>
+      <img width="500" src="img/case_tampa_display" />
+    </td>
+  </tr>
+</table>
+
+<div align=center>
+<h5>Figura []: Modelo impresso, completo</h5>
+<img src="img/case_completo" width="500">
+</div> <br>
 
 ## 2. Testes e resultados Finais
 
