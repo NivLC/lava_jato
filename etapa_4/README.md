@@ -89,8 +89,8 @@ Na base da bacia, foi previsto um futo para passar a fiação necessária do pie
       <img width="500" src="img/case_base_bacia" />
     </td>
     <td align="center">
-    <h5>Figura : Base da fonte/controle</h5>
-      <img width="500" src="img/case_base_fonte" />
+    <h5>Figura : Base e tampa do display - frente</h5>
+      <img width="500" src="img/case_bt_display_frente.jpg" />
     </td>
   </tr>
 </table>
@@ -98,12 +98,12 @@ Na base da bacia, foi previsto um futo para passar a fiação necessária do pie
 <table align="center">
   <tr>
     <td align="center">
-    <h5>Figura : Base do display</h5>
+    <h5>Figura : Base da fonte/controle</h5>
       <img width="500" src="img/case_base_display" />
     </td>
     <td align="center">
-    <h5>Figura : Tampa do display</h5>
-      <img width="500" src="img/case_tampa_display" />
+    <h5>Figura : Base e tampa do display - costas</h5>
+      <img width="500" src="img/case_bt_display_costas.jpg" />
     </td>
   </tr>
 </table>
