@@ -6,7 +6,9 @@ Na etapa 4, objetiva-se:
 - Calibrar ponto de operação;
 - Refinar hardware/firmware.
 
-## 1. Modelo 3D
+## 1. Protótipo final: Refinamento, consolidação do design e interface humano máquina
+
+## 1.2 Modelo 3D
 
 Como decidido na [etapa 2](../etapa_2/README.md), o case da limpadora foi projetado para impressão 3D. Objetivou-se modelar um case que fosse, ao mesmo tempo, seguro, bonito e prático. O primeiro rascunho conceitual pode ser visto na Figura [].
 
@@ -23,13 +25,13 @@ Como decidido na [etapa 2](../etapa_2/README.md), o case da limpadora foi projet
 
 **Ferramenta de modelagem 3D:** O [Onshape](https://www.onshape.com/en/) foi escolhido como ferramenta de modelagem devido à sua facilidade de aprendizado, com cursos na própria plataforma, e facilidade de uso por ser uma ferramenta que roda na nuvem, sem necessidade de instalação e processamento local.
 
-## 2. Testes e Ajustes
+## 1.3 Ajustes
 
 Na etapa anterior a transferência de potência do cristal para o recipiente de limpeza não se mostrou muito eficiente, além de indicar a formação de ondas estacionárias. Para contornar esses problemas, foram feitos ajustes em firmware e hardware.
 
-### 2.1. Hardware
+### Hardware
 
-#### Recipiente
+### Recipiente
 
 A mudança mais impactante do projeto foi a troca do recipiente de limpeza para um tamanho menor, mostrado na Figura []. Com a diminuição da carga, o cristal consegue transferir níveis de potência similares à configuração anterior com menos esforço e mais uniformemente. 
 
@@ -38,11 +40,11 @@ A mudança mais impactante do projeto foi a troca do recipiente de limpeza para 
 <img src="img/" width="600">
 </div> <br>
 
-### 2.2. Firmware
+### Firmware
 
 
 
-## 3. Resultados Finais
+## 2. Testes e resultados Finais
 
 ### Limpeza
 
