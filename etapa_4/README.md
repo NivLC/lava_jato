@@ -141,34 +141,27 @@ Na base da bacia, foi previsto um futo para passar a fiação necessária do pie
 <img src="img/" width="300">
 </div> <br>
 
-Para comparação, deixamos um objeto similar ao objeto de teste submerso em uma bacia sem excitação mecânica pelo mesmo período de tempo.
-As Figuras [] e [] mostram o objeto de teste antes e depois da limpeza, enquanto as Figuras [] e [] mostram o objeto similar que foi apenas deixado de molho.
+Para comparação, deixamos objetos similares aos objetos de teste submersos em uma bacia sem excitação mecânica pelo mesmo período de tempo.
+A Figura [] mostra um colar de teste após a limpeza, enquanto as Figuras [] e [] mostram os objetos similares que foram apenas deixados de molho em comparação aos objetos que foram submetidos à vibração.
 
 <table align="center">
   <tr>
     <td align="center">
-    <h5>Figura : Objeto de teste antes</h5>
-      <img width="500" src="img/" />
+    <h5>Figura : Objeto de teste após limpeza</h5>
+      <img width="500" src="img/teste1.jpeg" />
     </td>
     <td align="center">
-    <h5>Figura : Objeto de teste depois</h5>
-      <img width="500" src="img/" />
+    <h5>Figura : Comparação entre objetos</h5>
+      <img width="500" src="img/teste2.jpeg" />
+    </td>
+    <td align="center">
+    <h5>Figura : Comparação entre objetos</h5>
+      <img width="500" src="img/teste3.jpeg" />
     </td>
   </tr>
 </table>
 
-<table align="center">
-  <tr>
-    <td align="center">
-    <h5>Figura : Objeto similar antes</h5>
-      <img width="500" src="img/" />
-    </td>
-    <td align="center">
-    <h5>Figura : Objeto similar depois</h5>
-      <img width="500" src="img/" />
-    </td>
-  </tr>
-</table>
-
-## Referências (links/datasheets/livros)
-
+<video src="https://github.com/NivLC/lava_jato/blob/main/etapa_4/img/test.mp4"
+       controls
+       width="300">
+</video>
