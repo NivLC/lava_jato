@@ -55,11 +55,7 @@ Nesta etapa o código do display foi integrado com o código do PWM, implementan
 
 O vídeo abaixo mostra a medição no osciloscópio do preset de frequência selecionado, validando o funcionamento:
 
-
-<video src="https://github.com/user-attachments/assets/8c91662c-a500-49dc-9b42-20babfea52e5"
-       controls
-       width="500">
-</video>
+https://github.com/user-attachments/assets/8c91662c-a500-49dc-9b42-20babfea52e5
 
 
 O acionamento do circuito ultrassônico é iniciado utilizando o preset de frequência ativo, havendo a possibilidade do usuário selecionar entre duas faixas de frequência já pré-determinadas ou cadastrar uma nova faixa de frequência, podendo ainda deletá-la depois que não houver mais utilidade.
@@ -68,17 +64,11 @@ O usuário pode também selecionar o tempo de limpeza por presets.
 
 O vídeo abaixo mostra o usuário adicionando uma faixa de frequência personalizada:
 
-<video src="https://github.com/user-attachments/assets/165837b2-61a0-429d-ab3e-1640fb343101"
-       controls
-       width="300">
-</video>
+https://github.com/user-attachments/assets/165837b2-61a0-429d-ab3e-1640fb343101
 
 Há também a opção "party mode", que toca uma música mostrada no vídeo abaixo. Não há benefícios específicos para a limpeza.
 
-<video src="https://github.com/user-attachments/assets/c2726a3e-f8e0-4379-9184-cb52efe86045"
-       controls
-       width="300">
-</video>
+https://github.com/user-attachments/assets/c2726a3e-f8e0-4379-9184-cb52efe86045"
 
 ## 1.2 Modelo 3D
 
@@ -164,11 +154,7 @@ Na base da bacia, foi previsto um furo para passar a fiação necessária do pie
 
 O vídeo abaixo mostra objetos sendo colocados no recipiente de limpeza junto com detergente.
 
-
-
 https://github.com/user-attachments/assets/e6bdd680-9543-43b9-8422-0a8935c69666
-
-
 
 Para comparação, deixamos objetos similares aos objetos de teste submersos em uma bacia sem excitação mecânica pelo mesmo período de tempo.
 A Figura [] mostra um colar de teste após a limpeza, enquanto as Figuras [] e [] mostram os objetos similares que foram apenas deixados de molho em comparação aos objetos que foram submetidos à vibração.
