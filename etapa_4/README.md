@@ -68,7 +68,7 @@ https://github.com/user-attachments/assets/165837b2-61a0-429d-ab3e-1640fb343101
 
 Há também a opção "party mode", que toca uma música mostrada no vídeo abaixo. Não há benefícios específicos para a limpeza.
 
-https://github.com/user-attachments/assets/c2726a3e-f8e0-4379-9184-cb52efe86045"
+https://github.com/user-attachments/assets/c2726a3e-f8e0-4379-9184-cb52efe86045
 
 ## 1.2 Modelo 3D
 
