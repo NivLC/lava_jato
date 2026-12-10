@@ -145,7 +145,7 @@ Na base da bacia, foi previsto um furo para passar a fiação necessária do pie
 
 <div align=center>
 <h5>Figura []: Modelo impresso, completo</h5>
-<img src="img/case_completo" width="500">
+<img src="img/case_completo.jpg" width="500">
 </div> <br>
 
 ## 2. Testes e resultados Finais
