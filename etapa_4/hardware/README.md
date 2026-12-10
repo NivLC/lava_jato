@@ -1,11 +1,6 @@
 # Hardware
 
-Breve descrição do hardware... 
+Todo o projeto KiCad se encontra nesta seção.
 
-
-## Referências (links/datasheets/livros)
-
-
-- [nRF Connect SDK](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/2.4.2/nrf/getting_started/modifying.html#configure-application>)
-
-
+**ultrasonic-cleaner**: Projeto da PCB de potência/microcontrolador. 
+**ultrasonic-cleaner-panel**: Projeto da PCB do display. 

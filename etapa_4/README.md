@@ -51,7 +51,13 @@ Na bacia nova a mistura de resina e endurecedor ficou mais equilibrada, endurece
 
 ### Firmware
 
-As alterações feitas no firmware
+Nesta etapa o código do display foi integrado com o código do PWM, implementando uma interface de usuário para realizar o controle de frequência e do tempo de limpeza.
+
+O acionamento do circuito ultrassônico é iniciado utilizando o preset de frequência ativo, havendo a possibilidade do usuário selecionar entre duas faixas de frequência já pré-determinadas ou cadastrar uma nova faixa de frequência, podendo ainda deletá-la depois que não houver mais utilidade.
+
+O usuário pode também selecionar o tempo de limpeza por presets.
+
+Há também a opção "party mode", que toca uma música. Não há benefícios específicos para a limpeza.
 
 
 ## 1.2 Modelo 3D
@@ -92,7 +98,7 @@ Veja, nas Figuras [] a [], as vistas de cada parte do modelo.
   </tr>
 </table>
 
-Na base da bacia, foi previsto um futo para passar a fiação necessária do piezoelétrico para a placa de controle; Na base da fonte e da placa de controle, foi previsto encaixes para a fonte, com plataformas elevadas para parafusar a placa de controle acima da fonte. Além disso, foi previsto um encaixe em T entre a base da fonte com a base do display, e um furo retangular para passar a fiação necessária entre a fonte, placa de controle e o display. Já na tampa do display, foi previsto, também, um encaixe em T com a base do display, além de espaçadores para parafusar o display e o knob.  A seguir, na Figura [],  uma prévia do modelo completo.
+Na base da bacia, foi previsto um furo para passar a fiação necessária do piezoelétrico para a placa de controle; Na base da fonte e da placa de controle, foi previsto encaixes para a fonte, com plataformas elevadas para parafusar a placa de controle acima da fonte. Além disso, foi previsto um encaixe em T entre a base da fonte com a base do display, e um furo retangular para passar a fiação necessária entre a fonte, placa de controle e o display. Já na tampa do display, foi previsto, também, um encaixe em T com a base do display, além de espaçadores para parafusar o display e o knob.  A seguir, na Figura [],  uma prévia do modelo completo.
 
 <div align=center>
 <h5>Figura []: Prévia do modelo 3D</h5>
