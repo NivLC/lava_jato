@@ -59,6 +59,7 @@ Nesta etapa o código do display foi integrado com o código do PWM, implementan
 O vídeo abaixo mostra a medição no osciloscópio do preset de frequência selecionado, validando o funcionamento:
 
 https://github.com/user-attachments/assets/8c91662c-a500-49dc-9b42-20babfea52e5
+
 O acionamento do circuito ultrassônico é iniciado utilizando o preset de frequência ativo, havendo a possibilidade do usuário selecionar entre duas faixas de frequência já pré-determinadas ou cadastrar uma nova faixa de frequência, podendo ainda deletá-la depois que não houver mais utilidade. O vídeo mostra a saída do microcontrolador que é a entrada do driver. É possível observar a mudança de frequência conforme o usuário configura através da IHM. O vídeo também mostra o sweep da frequência, que serve para mitigar o efeito das ondas estacionárias.
 
 O usuário pode também selecionar o tempo de limpeza por presets.
@@ -66,6 +67,7 @@ O usuário pode também selecionar o tempo de limpeza por presets.
 O vídeo abaixo mostra o usuário adicionando uma faixa de frequência personalizada:
 
 https://github.com/user-attachments/assets/165837b2-61a0-429d-ab3e-1640fb343101
+
 O usuário pode configurar a frequência de ativação do driver e também o range do sweep de frequência, determinando de qual a qual frequência o sweep varia.
 
 
