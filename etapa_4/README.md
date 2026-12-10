@@ -21,18 +21,37 @@ Na etapa anterior a transferência de potência do cristal para o recipiente de 
 
 ### Hardware
 
-### Recipiente
+#### Recipiente
 
 A mudança mais impactante do projeto foi a troca do recipiente de limpeza para um tamanho menor, mostrado na Figura []. Com a diminuição da carga, o cristal consegue transferir níveis de potência similares à configuração anterior com menos esforço e mais uniformemente. 
 
 <div align=center>
 <h5>Figura : Recipientes antigo e novo</h5>
-<img src="img/" width="600">
+<img src="img/recipientes.jpeg" width="600">
 </div> <br>
+
+#### Fixação
+
+Outra mudança foi a fixação do cristal na bacia nova. Na bacia antiga foi usada muita resina na mistura, o que deixou uma camada grossa com aspecto de silicone que amortecia grande parte da vibração do piezo. 
+
+Na bacia nova a mistura de resina e endurecedor ficou mais equilibrada, endurecendo rapidamente.
+
+<table align="center">
+  <tr>
+    <td align="center">
+    <h5>Figura : Fixação na bacia antiga</h5>
+      <img width="400" src="img/epoxi_old.jpeg" />
+    </td>
+    <td align="center">
+    <h5>Figura : Fixação na bacia nova</h5>
+      <img width="400" src="img/epoxi_new.jpeg" />
+    </td>
+  </tr>
+</table>
 
 ### Firmware
 
-
+As alterações feitas no firmware
 
 
 ## 1.2 Modelo 3D
@@ -123,7 +142,7 @@ Na base da bacia, foi previsto um futo para passar a fiação necessária do pie
 </div> <br>
 
 Para comparação, deixamos um objeto similar ao objeto de teste submerso em uma bacia sem excitação mecânica pelo mesmo período de tempo.
-As Figuras [] e [] mostram o objeto de teste antes e depois da limpeza, enquanto as Figuras [] e [] mostram o objeto similar que fo apenas deixado de molho.
+As Figuras [] e [] mostram o objeto de teste antes e depois da limpeza, enquanto as Figuras [] e [] mostram o objeto similar que foi apenas deixado de molho.
 
 <table align="center">
   <tr>
@@ -150,16 +169,6 @@ As Figuras [] e [] mostram o objeto de teste antes e depois da limpeza, enquanto
     </td>
   </tr>
 </table>
-
-### Demonstração de alternância de cristais
-
-O design do projeto permite a portabilidade para diferentes cristais, desde que operem dentro dos limites de energia do sistema.
-Para demonstração, colocamos o recipiente novo em paralelo com o recipiente antigo, cada um com seu crital, em paralelo. Para selecionar qual recipiente desejamos excitar uma chave seletora é suficiente, demonstrado na Figura [].
-
-<div align=center>
-<h5>Figura : Alternância do cristal</h5>
-<img src="img/" width="300">
-</div> <br>
 
 ## Referências (links/datasheets/livros)
 
