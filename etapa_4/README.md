@@ -121,7 +121,7 @@ Na base da bacia, foi previsto um furo para passar a fiação necessária do pie
   <tr>
     <td align="center">
     <h5>Figura : Base da bacia</h5>
-      <img width="500" src="img/case_base_bacia" />
+      <img width="500" src="img/case_b_recipiente.png" />
     </td>
     <td align="center">
     <h5>Figura : Base e tampa do display - frente</h5>
@@ -134,7 +134,7 @@ Na base da bacia, foi previsto um furo para passar a fiação necessária do pie
   <tr>
     <td align="center">
     <h5>Figura : Base da fonte/controle</h5>
-      <img width="500" src="img/case_base_display" />
+      <img width="500" src="img/case_b_fonte.jpg" />
     </td>
     <td align="center">
     <h5>Figura : Base e tampa do display - costas</h5>
