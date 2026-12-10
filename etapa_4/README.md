@@ -136,10 +136,13 @@ Na base da bacia, foi previsto um futo para passar a fiação necessária do pie
 
 ### Limpeza
 
-<div align=center>
-<h5>Figura : Timelapse da limpeza</h5>
-<img src="img/" width="300">
-</div> <br>
+O vídeo abaixo mostra objetos sendo colocados no recipiente de limpeza junto com detergente.
+
+
+
+https://github.com/user-attachments/assets/e6bdd680-9543-43b9-8422-0a8935c69666
+
+
 
 Para comparação, deixamos objetos similares aos objetos de teste submersos em uma bacia sem excitação mecânica pelo mesmo período de tempo.
 A Figura [] mostra um colar de teste após a limpeza, enquanto as Figuras [] e [] mostram os objetos similares que foram apenas deixados de molho em comparação aos objetos que foram submetidos à vibração.
@@ -161,7 +164,6 @@ A Figura [] mostra um colar de teste após a limpeza, enquanto as Figuras [] e [
   </tr>
 </table>
 
-<video src="img/test.mp4"
-       controls
-       width="300">
-</video>
+
+
+
