@@ -161,7 +161,7 @@ A Figura [] mostra um colar de teste após a limpeza, enquanto as Figuras [] e [
   </tr>
 </table>
 
-<video src="https://github.com/NivLC/lava_jato/blob/main/etapa_4/img/test.mp4"
+<video src="img/test.mp4"
        controls
        width="300">
 </video>
