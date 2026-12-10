@@ -52,7 +52,7 @@ Na bacia nova a mistura de resina e endurecedor ficou mais equilibrada, endurece
 ### Firmware
 <div align=center>
 <h5>Figura : Recipientes antigo e novo</h5>
-<img src="img/recipientes.jpeg" width="600">
+<img src="img/diagrama_de_estados.bmp" width="600">
 </div> <br>
 Nesta etapa o código do display foi integrado com o código do PWM, implementando uma interface de usuário para realizar o controle de frequência e do tempo de limpeza.
 
